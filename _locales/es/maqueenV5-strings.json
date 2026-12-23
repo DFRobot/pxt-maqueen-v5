@@ -64,7 +64,6 @@
     "Maqueen_V5.BleCmdDefault|block": "Comando Bluetooth por defecto para MaqueenV5 %cmd",
     "Maqueen_V5.BleGetCmd|block": "Obtener comando Bluetooth",
     "Maqueen_V5.BlecallbackUser|block": "Ejecutar al recibir comando Bluetooth",
-    "Maqueen_V5|block": "Maqueen v5",
     "maqueen.LEDswitch.turnOn|block": "encender",
     "maqueen.LEDswitch.turnOff|block": "apagar",
     "maqueen.LED.LEDLeft|block": "izquierdo",

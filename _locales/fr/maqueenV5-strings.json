@@ -64,7 +64,6 @@
     "Maqueen_V5.BleCmdDefault|block": "Configuration de contrôle par Bluetooth par défaut de Maqueen V5 %cmd",
     "Maqueen_V5.BleGetCmd|block": "Obtenir la commande Bluetooth",
     "Maqueen_V5.BlecallbackUser|block": "Lorsqu'une commande Bluetooth est reçue",
-    "Maqueen_V5|block": "Maqueen v5",
     "maqueen.LED.LEDLeft|block": "LEDGauche",
     "maqueen.LED.LEDRight|block": "LEDDroite",
     "maqueen.LEDswitch.turnOff|block": "éteindre",

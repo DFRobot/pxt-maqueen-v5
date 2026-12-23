@@ -91,7 +91,6 @@
     "Maqueen_V5.setRgbOff|block": "vypni LED světlo %type(vlevo)",
     "Maqueen_V5.setRgbchange|block": "nastav gradient LED světla %type(vlevo)| s rychlostí změny %SpeedGrade(1)",
     "Maqueen_V5.setRgblLed|block": "nastav LED světlo %type(vlevo) na %rgb(červenou) barvu",
-    "Maqueen_V5|block": "Maqueen v5",
     "maqueen.LED.LEDLeft|block": "levou",
     "maqueen.LED.LEDRight|block": "pravou",
     "maqueen.LEDswitch.turnOff|block": "vypnuto",
