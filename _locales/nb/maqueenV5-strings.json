@@ -65,7 +65,6 @@
     "Maqueen_V5.BleGetCmd|block": "Hent Bluetooth kommando",
     "Maqueen_V5.BlecallbackUser|block": "Kjør når Bluetooth kommando mottas",
     "Maqueen_V5|block": "Maqueen v5",
-    "{id:category}Maqueen_V5": "Maqueen v5",
     "maqueen.LEDswitch.turnOn|block": "på",
     "maqueen.LEDswitch.turnOff|block": "av",
     "maqueen.LED.LEDLeft|block": "venstre",

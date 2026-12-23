@@ -49,7 +49,6 @@
     "Maqueen_V5.BlecallbackUser|block": "当接收到麦昆V5蓝牙命令",
     "Maqueen_V5.BleModule|block": "麦昆V5蓝牙%cmd",
     "Maqueen_V5|block": "麦昆v5",
-    "{id:category}Maqueen_V5": "麦昆v5",
     "maqueen.LEDswitch.turnOn|block": "打开",
     "maqueen.LEDswitch.turnOff|block": "关闭",
     "maqueen.LED.LEDLeft|block": "左侧",

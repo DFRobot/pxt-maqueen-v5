@@ -65,7 +65,6 @@
     "Maqueen_V5.BleGetCmd|block": "ブルートゥースコマンドを取得",
     "Maqueen_V5.BlecallbackUser|block": "ブルートゥースコマンドを受信したとき",
     "Maqueen_V5|block": "Maqueen v5",
-    "{id:category}Maqueen_V5": "Maqueen v5",
     "maqueen.LED.LEDLeft|block": "左",
     "maqueen.LED.LEDRight|block": "右",
     "maqueen.LEDswitch.turnOn|block": "つける",

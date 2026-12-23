@@ -49,7 +49,6 @@
     "Maqueen_V5.BlecallbackUser|block": "Maqueen V5 블루투스 명령 수신 시",
     "Maqueen_V5.BleModule|block": "Maqueen V5 블루투스 %cmd",
     "Maqueen_V5|block": "마퀸 v5",
-    "{id:category}Maqueen_V5": "마퀸 v5",
     "maqueen.LEDswitch.turnOn|block": "켜기",
     "maqueen.LEDswitch.turnOff|block": "끄기",
     "maqueen.LED.LEDLeft|block": "왼쪽",
