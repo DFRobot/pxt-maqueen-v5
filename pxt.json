@@ -1,0 +1,48 @@
+{
+    "name": "maqueenV5",
+    "version": "0.1.0",
+    "description": "MakeCode extension for Maqueen V5, designed by DFRobot",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "ir": "github:dfrobot/pxt-dfrobot_newir#v0.0.4"
+    },
+    "files": [
+        "maqueenV5.ts",
+        "README.md",
+        "_locales/zh-cn/maqueenV5-strings.json",
+        "_locales/zh-cn/maqueenV5-jsdoc-strings.json",
+        "_locales/zh-tw/maqueenV5-strings.json",
+        "_locales/zh-tw/maqueenV5-jsdoc-strings.json",
+        "_locales/pt/maqueenV5-strings.json",
+        "_locales/pt/maqueenV5-jsdoc-strings.json",
+        "_locales/fr/maqueenV5-strings.json",
+        "_locales/fr/maqueenV5-jsdoc-strings.json",
+        "_locales/es/maqueenV5-strings.json",
+        "_locales/es/maqueenV5-jsdoc-strings.json",
+        "_locales/nb/maqueenV5-strings.json",
+        "_locales/nb/maqueenV5-jsdoc-strings.json",
+        "_locales/cs/maqueenV5-strings.json",
+        "_locales/cs/maqueenV5-jsdoc-strings.json",
+        "_locales/pl/maqueenV5-strings.json",
+        "_locales/pl/maqueenV5-jsdoc-strings.json",
+        "_locales/ru/maqueenV5-strings.json",
+        "_locales/ru/maqueenV5-jsdoc-strings.json",
+        "_locales/ja/maqueenV5-strings.json",
+        "_locales/ja/maqueenV5-jsdoc-strings.json",
+        "_locales/ko/maqueenV5-strings.json",
+        "_locales/ko/maqueenV5-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "8.0.22",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}

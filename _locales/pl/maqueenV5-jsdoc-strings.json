@@ -1,0 +1,6 @@
+{
+    "Maqueen_V5.BleCmdDefault": "Domyślne sterowanie poleceniami Bluetooth. Otrzymane wartości odpowiadają kolejno: 1: jedź do przodu, 2: jedź do tyłu, 3: skręć w lewo, 4: skręć w prawo, 5: RGB czerwony, 6: RGB zielony, 7: RGB niebieski, 8: RGB purpurowy, 9: RGB żółty, 10: RGB cyjan, 11: RGB biały, 12: RGB wyłączone, 13: serwo 1 w prawo, 14: serwo 1 w lewo, 15: serwo 2 w prawo, 16: serwo 2 w lewo.",
+    "Maqueen_V5.BleGetCmd|block": "Pobiera polecenie Bluetooth.",
+    "Maqueen_V5.BlecallbackUser|block": "Wykonuje kod po odebraniu polecenia Bluetooth.",
+    "maqueen.writeLED": "Włącza albo wyłącza diodę LED."
+}
